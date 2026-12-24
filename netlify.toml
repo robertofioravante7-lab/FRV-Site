@@ -58,6 +58,21 @@
   status = 200
   force = true
 
+# Repasse da pagina de entregas (projeto Petronect, 24/12/2026).
+# Tudo em /entregas vem do projeto painel-entregas na Vercel, com a tranca de acesso de la.
+# Motivo: a lista e os arquivos sao internos e nao podem morar neste repositorio publico.
+[[redirects]]
+  from = "/entregas"
+  to = "https://painel-entregas-pi.vercel.app/entregas/"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/entregas/*"
+  to = "https://painel-entregas-pi.vercel.app/entregas/:splat"
+  status = 200
+  force = true
+
 # Cabecalhos de seguranca, em todas as respostas.
 #
 # Content-Security-Policy: o navegador so executa codigo e so carrega recursos
